@@ -1,0 +1,507 @@
+
+/* ==============================
+   PENGATURAN DASAR
+============================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: white;
+    color: #51465e;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ==============================
+   HEADER
+============================== */
+header {
+    text-align: center;
+    padding: 70px 20px;
+    border: 3px solid #b794f6;
+    border-radius: 18px;
+    margin: 20px auto;
+    min-height: 250px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1 {
+    color: #fdfdfd;
+    font-size: 40px;
+    text-shadow: 1px 1px 3px rgb(83, 81, 76);
+}
+
+header h3 {
+    color: #ffffff;
+    font-size: 35px;
+    text-shadow: 1px 1px 3px rgb(1, 9, 85);
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+nav {
+    background-color: #fff0f6;
+    border: 2px solid #f4a6c1;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #a34f83;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #8055a5;
+    text-decoration: underline;
+}
+
+/* ==============================
+   SECTION
+============================== */
+
+section {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    background-color: #faf7ff;
+}
+
+section h2 {
+    margin-bottom: 12px;
+    color: #8055a5;
+}
+
+section h3 {
+    margin-bottom: 10px;
+}
+
+/* Warna setiap section */
+
+section:nth-of-type(1) {
+    background-color: #f3eaff;
+    border: 3px solid #b794f6;
+}
+
+section:nth-of-type(2) {
+    background-color: #e8f8e8;
+    border: 3px solid #8bcf9b;
+}
+
+section:nth-of-type(3) {
+    background-color: #fff0f5;
+    border: 3px solid #f4a6c1;
+}
+
+section:nth-of-type(4) {
+    background-color: #e8f3ff;
+    border: 3px solid #91c4f2;
+}
+
+section:nth-of-type(5) {
+    background-color: #fff8df;
+    border: 3px solid #f0cd62;
+}
+
+/* ==============================
+   PROFILE
+============================== */
+
+.profile {
+    background-color: #fff0f5;
+    border: 3px solid #f4a6c1;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #d9b8ff;
+    margin-bottom: 12px;
+}
+
+/* ==============================
+   PARAGRAF DAN TEKS
+============================== */
+
+p {
+    margin-bottom: 12px;
+}
+
+mark {
+    background-color: #fff0a8;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+/* Warna tombol */
+
+.s-id {
+    background: #333333;
+    color: white;
+}
+
+.instagram {
+    background: #861438;
+    color: white;
+}
+
+.tiktok {
+    background: #818bad;
+    color: white;
+}
+
+.youtube {
+    background: #c43030;
+    color: white;
+}
+
+.twitter {
+    background: #f5f0e7;
+    color: #444444;
+}
+
+.spotify {
+    background: #096e2d;
+    color: white;
+}
+
+
+/* ==============================
+   LIST
+============================== */
+/* GALLERY */
+figure {
+    display: inline-block;
+    vertical-align: top;
+
+    width: 30%;
+    margin: 10px 1%;
+
+    background: #fff4f9;
+    padding: 12px;
+
+    border-radius: 20px;
+    border: 2px solid #ffe0ef;
+
+    text-align: center;
+    transition: 0.3s;
+}
+
+figure:hover {
+    transform: translateY(-6px) rotate(-1deg);
+    background: #eff9ff;
+}
+
+figure img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+
+    border-radius: 15px;
+    border: 3px solid white;
+}
+
+figcaption h3 {
+    color: #d77eae;
+    font-size: 18px;
+}
+
+figcaption p {
+    font-size: 14px;
+}
+
+
+/* ==============================
+   TABEL
+============================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f3eaff;
+    border: 2px solid #b794f6;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 2px solid #c9b5e8;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #fff4c2;
+    color: #795c83;
+}
+
+td {
+    background-color: #f0f8ff;
+}
+
+/* ==============================
+   temukan saya
+============================== */
+
+.temukan-saya {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.temukan-saya h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.social-list li {
+    margin: 0;
+    padding: 0;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 58px;
+
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.social:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.08);
+}
+
+/* ==============================
+   FORM
+============================== */
+
+form {
+    background-color: #e8f8e8;
+    border: 3px solid #8bcf9b;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 2px solid #b8d9c0;
+    border-radius: 8px;
+    background-color: white;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* ==============================
+   BUTTON
+============================== */
+
+button {
+    background: linear-gradient(
+        135deg,
+        #ffd6e8,
+        #e6d6ff,
+        #d6eaff
+    );
+    border: 2px solid #e58caf;
+    border-radius: 10px;
+    padding: 10px 22px;
+    color: #704b83;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f4c5e0;
+}
+
+/* ==============================
+   GALERI FOTO
+============================== */
+
+#galeri {
+    background-color: #fff0f5;
+    border: 3px solid #f4a6c1;
+    border-radius: 18px;
+    padding: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+#galeri h2,
+#galeri > p {
+    grid-column: 1 / -1;
+}
+
+/* Foto pertama */
+
+#galeri figure:nth-of-type(1) {
+    background-color: #f3eaff;
+    border: 3px solid #b794f6;
+    border-radius: 15px;
+    padding: 12px;
+}
+
+/* Foto kedua */
+
+#galeri figure:nth-of-type(2) {
+    background-color: #fff0f5;
+    border: 3px solid #f4a6c1;
+    border-radius: 15px;
+    padding: 12px;
+}
+
+/* Foto ketiga */
+
+#galeri figure:nth-of-type(3) {
+    background-color: #e8f8e8;
+    border: 3px solid #8bcf9b;
+    border-radius: 15px;
+    padding: 12px;
+}
+
+#galeri img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 3px solid #f0cd62;
+    border-radius: 10px;
+}
+
+#galeri figcaption {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    color: #795c83;
+}
+
+/* ==============================
+   VIDEO
+============================== */
+
+video {
+    width: 100%;
+    max-width: 500px;
+    background-color: #e8f8e8;
+    border: 3px solid #8bcf9b;
+    border-radius: 12px;
+    display: block;
+    margin: 15px auto;
+}
+
+/* ==============================
+   AUDIO
+============================== */
+
+audio {
+    width: 100%;
+    margin: 15px 0;
+    background-color: #f3eaff;
+    border: 3px solid #b794f6;
+    border-radius: 20px;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background-color: #fff8df;
+    border: 3px solid #f0cd62;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    margin: 25px auto;
+    color: #795c45;
+}
+
+/* ==============================
+   RESPONSIVE / TAMPILAN HP
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    #galeri {
+        grid-template-columns: 1fr;
+    }
+
+    #galeri img {
+        height: 200px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
